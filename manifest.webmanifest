@@ -1,0 +1,17 @@
+{
+  "name": "Little by Little 2027",
+  "short_name": "Little by Little",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f6f1e7",
+  "theme_color": "#f5f0e6",
+  "icons": [
+    {
+      "src": "rabbit.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
